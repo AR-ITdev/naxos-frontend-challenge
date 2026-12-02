@@ -18,7 +18,8 @@ CSS esistente, React, TypeScript e Vite; nessuna dipendenza aggiuntiva.
 
 ## Output atteso
 
-- Colori viola e blu ardesia, superfici chiare e tipografia sans-serif.
+- Colori viola e blu ardesia, superfici chiare e Space Grotesk incluso con
+  licenza SIL Open Font License 1.1.
 - Header scuro, controlli con accenti viola e card coerenti con il sito Naxos.
 - Interfaccia leggibile e responsive, mantenendo accessibilità e stati esistenti.
 
@@ -34,5 +35,5 @@ CSS esistente, React, TypeScript e Vite; nessuna dipendenza aggiuntiva.
 [x] Completata
 
 Completata il: 2026-12-02
-Note: Palette Naxos e componenti visivi applicati con CSS esistente; nessuna
-dipendenza o modifica funzionale.
+Note: Palette, componenti visivi e font Space Grotesk distribuiti localmente;
+nessuna dipendenza npm o modifica funzionale.

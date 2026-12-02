@@ -13,6 +13,8 @@ tramite JSONPlaceholder.
   e paginazione di 10 post per pagina. Default: decrescente.
 - Interfaccia pulita, chiara e responsive, ispirata alla palette Naxos:
   viola `#a855f7`, blu ardesia `#1e293b` e superfici chiare.
+- Tipografia Space Grotesk, con i pesi usati dal sito Naxos inclusi localmente;
+  licenza SIL Open Font License 1.1 in `public/fonts/OFL.txt`.
 - Nessun backend o dato persistente. Se la POST fallisce, mantenere il form,
   mostrare l'errore e consentire un nuovo tentativo.
 

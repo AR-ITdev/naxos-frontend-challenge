@@ -54,7 +54,7 @@ decrescente per mostrare il nuovo post in cima.
 - Stack scelto dall'utente: React, TypeScript e Vite.
 - Direzione visiva scelta dall'utente: pulita, chiara e responsive, ispirata
   allo stile Naxos con viola `#a855f7`, blu ardesia `#1e293b` e superfici
-  chiare.
+  chiare e tipografia Space Grotesk.
 - Posizione del form scelta: card sopra l'elenco dei post.
 - POST, ricerca, ordinamento e paginazione devono funzionare insieme.
 - Una modifica alla ricerca o all'ordinamento e una creazione riuscita
@@ -75,12 +75,12 @@ decrescente per mostrare il nuovo post in cima.
 ## Scelte implementate
 
 React, TypeScript e Vite alimentano una UI pulita e responsive, con palette
-Naxos viola/blu ardesia, header scuro e card chiare. La lista valida e mappa la
-risposta API; il form in una card sopra l'elenco invia una POST dimostrativa,
-mantenendo i nuovi post solo nella sessione. Ricerca e ordinamento riportano
-alla prima pagina; dopo la creazione riuscita si azzerano ricerca e ordinamento
-per mostrare il nuovo post in cima. Non sono stati aggiunti backend o
-persistenza.
+Naxos viola/blu ardesia, tipografia Space Grotesk, header scuro e card chiare.
+La lista valida e mappa la risposta API; il form in una card sopra l'elenco
+invia una POST dimostrativa, mantenendo i nuovi post solo nella sessione.
+Ricerca e ordinamento riportano alla prima pagina; dopo la creazione riuscita
+si azzerano ricerca e ordinamento per mostrare il nuovo post in cima. Non sono
+stati aggiunti backend o persistenza.
 
 ## Criteri di accettazione
 

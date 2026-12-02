@@ -38,8 +38,8 @@ questo ADR.
    browser per il MVP. Di conseguenza non è previsto un diagramma ER.
 7. **Direzione visiva:** interfaccia pulita, chiara e responsive, ispirata
    allo stile Naxos (viola `#a855f7`, blu ardesia `#1e293b`, superfici chiare,
-   header scuro e card arrotondate), con il form in una card sopra l'elenco.
-   Scelta dall'utente il 2026-12-02.
+   Space Grotesk, header scuro e card arrotondate), con il form in una card
+   sopra l'elenco. Scelta dall'utente il 2026-12-02.
 
 ## Alternative considerate
 
