@@ -9,8 +9,8 @@ tramite JSONPlaceholder.
 - Lista dei post da `https://jsonplaceholder.typicode.com/posts`.
 - Form con titolo e corpo obbligatori; la creazione invia una POST dimostrativa
   (`userId: 1`) e aggiorna solo lo stato della sessione.
-- Ricerca su titolo e testo; ordinamento per sequenza originale/inversa o
-  titolo A–Z/Z–A e paginazione di 10 post per pagina. Default: sequenza inversa.
+- Ricerca su titolo e testo; ordinamento crescente/decrescente o titolo A–Z/Z–A
+  e paginazione di 10 post per pagina. Default: decrescente.
 - Interfaccia pulita, chiara e responsive.
 - Nessun backend o dato persistente. Se la POST fallisce, mantenere il form,
   mostrare l'errore e consentire un nuovo tentativo.

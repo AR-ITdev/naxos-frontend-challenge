@@ -253,8 +253,8 @@ function App() {
                   value={sortOption}
                   onChange={(event) => handleSortChange(event.target.value)}
                 >
-                  <option value="source-reverse">Sequenza inversa</option>
-                  <option value="source-original">Sequenza originale</option>
+                  <option value="source-reverse">Decrescente</option>
+                  <option value="source-original">Crescente</option>
                   <option value="title-asc">Titolo · A–Z</option>
                   <option value="title-desc">Titolo · Z–A</option>
                 </select>

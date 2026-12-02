@@ -25,13 +25,13 @@ questo ADR.
    Se la POST fallisce, conservare i campi, mostrare l'errore e permettere un
    retry; non aggiungere in silenzio il post solo localmente.
 4. **Extra:** includere ricerca su titolo/corpo, ordinamento e paginazione.
-   Usare 10 elementi per pagina. Ordinare per sequenza API originale/inversa
-   o titolo A-Z/Z-A; default sequenza inversa. Gli ID API sono usati
+   Usare 10 elementi per pagina. Ordinare in modo crescente/decrescente o
+   per titolo A-Z/Z-A; default decrescente. Gli ID API sono usati
    internamente ma non mostrati nell'interfaccia. Tornare alla prima pagina
    quando cambia la ricerca o l'ordinamento e dopo una creazione riuscita.
    L'utente ha
    confermato queste scelte il 2026-12-02. Dopo una creazione riuscita,
-   azzerare la ricerca e ripristinare la sequenza inversa per mostrare
+   azzerare la ricerca e ripristinare l'ordinamento decrescente per mostrare
    il nuovo post in cima.
 5. **Stack:** React, TypeScript e Vite, scelti dall'utente il 2026-12-02.
 6. **Persistenza e modello dati:** non introdurre backend, database o storage

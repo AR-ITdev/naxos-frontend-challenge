@@ -18,9 +18,9 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Output atteso
 
-- Sequenza originale/inversa dell'API, determinata internamente dagli ID.
+- Ordinamento crescente/decrescente dell'API, determinato internamente dagli ID.
 - Ordinamento alfabetico del titolo A-Z/Z-A.
-- Ordinamento iniziale per sequenza inversa.
+- Ordinamento iniziale decrescente.
 - Compatibilità con ricerca e paginazione.
 - Quando cambia l'ordinamento, tornare alla prima pagina.
 - Nessun identificativo numerico o riferimento all'ID mostrato nell'interfaccia.
