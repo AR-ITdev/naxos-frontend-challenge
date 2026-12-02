@@ -1,7 +1,7 @@
 # Naxos Frontend Challenge
 
-Documentazione e piano di lavoro per un frontend che consulta e crea post
-tramite JSONPlaceholder. L'applicazione non è ancora implementata.
+Frontend React e TypeScript per consultare, cercare e creare post dimostrativi
+tramite JSONPlaceholder.
 
 ## Perimetro concordato
 
@@ -25,9 +25,26 @@ tramite JSONPlaceholder. L'applicazione non è ancora implementata.
 
 ## Stato e avvio
 
-Al momento il repository contiene solo documentazione e diagrammi: non ci sono
-dipendenze o comandi di avvio da eseguire. Le istruzioni per installazione e
-avvio andranno aggiunte quando l'applicazione sarà implementata.
+Richiede Node.js 22.12 o successivo e npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Il server Vite stampa l'indirizzo locale per aprire l'app. I controlli
+disponibili sono:
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+La lista iniziale arriva da JSONPlaceholder. I post creati vengono inviati
+all'API dimostrativa e aggiunti solo allo stato della sessione: non persistono
+dopo un ricaricamento. Una creazione riuscita azzera ricerca e ordinamento,
+torna alla prima pagina e mostra il nuovo post in cima.
 
 Il lavoro è tracciato nell'[issue #1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
 e nei piani `.specs/plans/`.

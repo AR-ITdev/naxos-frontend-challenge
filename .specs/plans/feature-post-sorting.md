@@ -32,4 +32,8 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Stato
 
-[ ] Non iniziata
+[x] Completata
+
+Completata il: 2026-12-02
+Note: Ordinamento ID/titolo in entrambe le direzioni, senza mutare l'array
+sorgente, implementato e verificato.

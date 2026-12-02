@@ -120,11 +120,10 @@ dei ruoli non sostituisce le autorizzazioni dell'utente.
 
 ## Modalità corrente
 
-Il task autorizzato al momento è la preparazione del workflow e dei documenti
-di riferimento. La challenge applicativa non è autorizzata in questa fase e
-non va implementata fino a una richiesta esplicita.
+L'implementazione applicativa può iniziare dopo una richiesta esplicita
+dell'utente. Una volta autorizzata, seguire i piani approvati e aggiornare
+issue, piani e documentazione in base al lavoro effettivamente verificato.
 
-Il progetto è documentato e l'implementazione applicativa non è iniziata.
 Verificare branch, remote e issue tracker all'inizio di ogni task; usare
 `.specs/plans/` come tracciamento locale e aggiornare i dati Git reali, senza
 codificare in questo documento uno stato che può cambiare.

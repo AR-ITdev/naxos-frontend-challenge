@@ -6,6 +6,7 @@ flowchart LR
     Validation[Validazione client]
     SessionState[Stato temporaneo della pagina]
     DataMapping[Validazione e mapping API]
+    PostsService[Client API post]
     Search[Ricerca titolo/corpo]
     Sort[Ordinamento]
     Pagination[Paginazione]
@@ -13,14 +14,15 @@ flowchart LR
 
     User --> UI
     UI --> PostList
-    PostList -->|GET /posts| API
+    PostList -->|GET /posts| PostsService
+    PostsService -->|HTTPS| API
     API -->|corpo risposta GET/POST| DataMapping
-    API -->|errore di rete o HTTP| UI
+    PostsService -->|errore di rete o HTTP| UI
     DataMapping -->|modello frontend tipizzato| PostList
     DataMapping -->|risposta non valida| UI
     User --> PostForm
     PostForm --> Validation
-    Validation -->|POST simulata| API
+    Validation -->|POST simulata| PostsService
     DataMapping -->|esito valido| SessionState
     SessionState --> PostList
     PostList --> Search

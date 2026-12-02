@@ -8,7 +8,8 @@
 La challenge richiede la visualizzazione di post da JSONPlaceholder, creazione
 tramite form, stati di loading/errore e validazione. L'utente ha scelto tutti
 gli extra (ricerca, ordinamento e paginazione) e React + TypeScript + Vite.
-Al momento `frontend/` contiene documentazione, ma non un'applicazione.
+L'implementazione applicativa segue le decisioni e i vincoli registrati in
+questo ADR.
 
 ## Decisioni approvate
 
@@ -27,7 +28,9 @@ Al momento `frontend/` contiene documentazione, ma non un'applicazione.
    Usare 10 elementi per pagina. Ordinare per ID crescente/decrescente o titolo
    A-Z/Z-A; default ID decrescente. Quando cambia la ricerca o l'ordinamento,
    e dopo una creazione riuscita, tornare alla prima pagina. L'utente ha
-   confermato queste scelte il 2026-12-02.
+   confermato queste scelte il 2026-12-02. Dopo una creazione riuscita,
+   azzerare la ricerca e ripristinare l'ordinamento ID decrescente per mostrare
+   il nuovo post in cima.
 5. **Stack:** React, TypeScript e Vite, scelti dall'utente il 2026-12-02.
 6. **Persistenza e modello dati:** non introdurre backend, database o storage
    browser per il MVP. Di conseguenza non è previsto un diagramma ER.
@@ -46,6 +49,8 @@ Al momento `frontend/` contiene documentazione, ma non un'applicazione.
 
 - La creazione invia una POST dimostrativa e aggiorna lo stato locale; non è
   persistenza server-side.
+- Dopo una creazione riuscita, la UI azzera ricerca e ordinamento e torna alla
+  prima pagina per rendere subito visibile il nuovo post.
 - Gestione errori e stati vuoti sono parte dell'esperienza, non fallback
   silenziosi.
 - L'implementazione deve rispettare React, TypeScript e Vite; nuove dipendenze

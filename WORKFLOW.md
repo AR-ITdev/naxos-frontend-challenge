@@ -41,8 +41,8 @@ pubblicano o registrano modifiche richiedono autorizzazione esplicita.
 
 - Lavora esclusivamente dentro `frontend/`; non creare o modificare file al di
   fuori di questa cartella.
-- In questa fase **non implementare la challenge**. Il compito corrente è
-  definire il flusso di lavoro e queste istruzioni.
+- Implementa la challenge solo dopo una richiesta esplicita dell'utente; in
+  caso contrario, limita il lavoro ai documenti e al workflow richiesti.
 - Usa issue e branch solo se previsti dal progetto; aggiorna piani, brief, spec,
   ADR o diagrammi solo quando il cambiamento li rende pertinenti.
 - Un diagramma ER serve solo in presenza di un modello persistente e relazioni;
@@ -100,6 +100,8 @@ Prima di dichiarare concluso un intervento autorizzato:
 - Il comportamento della creazione simulata è trasparente per l'utente.
 - Ricerca, ordinamento e paginazione funzionano insieme senza modificare la
   collezione sorgente.
+- Dopo una creazione riuscita, ricerca e ordinamento si azzerano e il nuovo
+  post viene mostrato in cima alla prima pagina.
 - Il progetto può essere avviato seguendo le istruzioni aggiornate nel README.
 - La consegna spiega sinteticamente decisioni, esclusioni, compromessi e
   possibili miglioramenti.

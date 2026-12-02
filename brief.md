@@ -36,6 +36,8 @@ decrescente e titolo A-Z/Z-A. Quando cambiano ricerca o ordinamento, e dopo
 una creazione riuscita, la paginazione torna alla prima pagina. La POST usa
 `userId: 1` come dato demo; se fallisce, si conserva il form e si offre un
 retry senza fallback locale silenzioso.
+Se la creazione riesce, la ricerca si azzera e l'ordinamento torna a ID
+decrescente per mostrare il nuovo post in cima.
 
 ## Assunzioni e ambiguità
 
@@ -53,6 +55,8 @@ retry senza fallback locale silenzioso.
 - POST, ricerca, ordinamento e paginazione devono funzionare insieme.
 - Una modifica alla ricerca o all'ordinamento e una creazione riuscita
   riportano alla prima pagina.
+- Dopo una creazione riuscita, ricerca e ordinamento tornano ai valori
+  iniziali e il nuovo post appare in cima.
 - La risposta API va validata e mappata a un modello frontend tipizzato prima
   del rendering; i campi non usati nell'interfaccia non vanno esposti.
 
@@ -69,7 +73,8 @@ caricamento ed errore. Il form validerebbe titolo e corpo, invierebbe una POST
 simulata e mostrerebbe il nuovo elemento solo nella sessione, con il form in
 una card sopra l'elenco. Includerei ricerca, ordinamento e paginazione in
 un'interfaccia pulita, chiara e responsive; ricerca e ordinamento, come una
-creazione riuscita, riportano alla prima pagina. Non introdurrei persistenza o
+creazione riuscita, riportano alla prima pagina. Dopo la creazione, azzererei
+ricerca e ordinamento per mostrare il nuovo post. Non introdurrei persistenza o
 backend.
 
 ## Criteri di accettazione
@@ -85,6 +90,8 @@ backend.
   collezione sorgente.
 - Cambiando ricerca o ordinamento, e dopo una creazione riuscita, si torna alla
   prima pagina.
+- Dopo una creazione riuscita, ricerca e ordinamento si azzerano e il nuovo
+  post appare in cima.
 - Il progetto si avvia con le istruzioni aggiornate nel README.
 - La consegna spiega scelte, esclusioni, compromessi, miglioramenti futuri e
   strumenti AI eventualmente utilizzati.
@@ -93,4 +100,5 @@ backend.
 
 Brief ricavato dalla challenge di origine, il cui testo integrale resta locale
 e non è incluso nel repository pubblico. Perimetro, stack ed estetica sono
-stati scelti dall'utente il 2026-12-02. Nessuna implementazione è inclusa.
+stati scelti dall'utente il 2026-12-02. L'applicazione MVP è stata implementata
+e verificata il 2026-12-02; i piani feature riportano i controlli eseguiti.

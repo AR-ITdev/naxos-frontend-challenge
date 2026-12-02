@@ -35,4 +35,8 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Stato
 
-[ ] Non iniziata
+[x] Completata
+
+Completata il: 2026-12-02
+Note: Ricerca case-insensitive su titolo/corpo e reset pagina implementati e
+verificati.

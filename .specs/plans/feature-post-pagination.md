@@ -21,7 +21,8 @@ React, TypeScript e Vite, secondo ADR-001.
 - Controlli accessibili per pagina precedente/successiva e indicatore della
   pagina corrente.
 - Tornare alla prima pagina quando cambia la ricerca o l'ordinamento e dopo
-  una creazione riuscita.
+  una creazione riuscita. Dopo la creazione, azzerare la ricerca e ripristinare
+  l'ordinamento ID decrescente.
 - Stato coerente se il risultato filtrato non contiene elementi o riduce il
   numero di pagine disponibili.
 
@@ -36,4 +37,8 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Stato
 
-[ ] Non iniziata
+[x] Completata
+
+Completata il: 2026-12-02
+Note: Pagine da 10, limiti dei controlli, reset dopo ricerca/ordinamento e
+ritorno alla prima pagina con filtri ripristinati dopo la creazione verificati.

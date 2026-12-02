@@ -52,4 +52,8 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Stato
 
-[ ] Non iniziata
+[x] Completata
+
+Completata il: 2026-12-02
+Note: Validazione/mapping dell'intera risposta, stati loading/errore/retry e
+lista vuota implementati; verificati con test mirati e smoke test browser.
