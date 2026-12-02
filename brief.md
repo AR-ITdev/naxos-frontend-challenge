@@ -31,13 +31,15 @@ tecnico.
 5. Aggiungere ricerca, ordinamento e paginazione.
 
 Stack approvato: React, TypeScript e Vite. Scelte approvate: 10 post per
-pagina, ordinamento iniziale per ID decrescente e opzioni ID crescente/
-decrescente e titolo A-Z/Z-A. Quando cambiano ricerca o ordinamento, e dopo
-una creazione riuscita, la paginazione torna alla prima pagina. La POST usa
+pagina, sequenza inversa come ordinamento iniziale, sequenza originale e
+inversa e titolo A-Z/Z-A come opzioni. Gli ID sono usati internamente per la
+mappatura e l'ordinamento, ma non esposti nell'interfaccia. Quando cambiano
+ricerca o ordinamento, e dopo una creazione riuscita, la paginazione torna
+alla prima pagina. La POST usa
 `userId: 1` come dato demo; se fallisce, si conserva il form e si offre un
 retry senza fallback locale silenzioso.
-Se la creazione riesce, la ricerca si azzera e l'ordinamento torna a ID
-decrescente per mostrare il nuovo post in cima.
+Se la creazione riesce, la ricerca si azzera e l'ordinamento torna alla
+sequenza inversa per mostrare il nuovo post in cima.
 
 ## Assunzioni e ambiguità
 
@@ -59,6 +61,8 @@ decrescente per mostrare il nuovo post in cima.
   iniziali e il nuovo post appare in cima.
 - La risposta API va validata e mappata a un modello frontend tipizzato prima
   del rendering; i campi non usati nell'interfaccia non vanno esposti.
+- Gli identificativi numerici dei post non vengono mostrati nell'interfaccia;
+  restano dati interni per ordinamento e mappatura.
 
 ## Fuori dal perimetro iniziale
 

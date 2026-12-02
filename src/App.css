@@ -402,13 +402,6 @@
   margin-bottom: 13px;
 }
 
-.post-number {
-  color: var(--muted);
-  font-size: 9px;
-  font-weight: 750;
-  letter-spacing: 0.12em;
-}
-
 .session-tag {
   padding: 4px 7px;
   border-radius: 999px;

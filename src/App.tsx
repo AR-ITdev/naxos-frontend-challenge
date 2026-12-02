@@ -34,7 +34,7 @@ function App() {
   const [isLoading, setIsLoading] = useState(true)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [query, setQuery] = useState('')
-  const [sortOption, setSortOption] = useState<PostSortOption>('id-desc')
+  const [sortOption, setSortOption] = useState<PostSortOption>('source-reverse')
   const [currentPage, setCurrentPage] = useState(1)
   const [draft, setDraft] = useState<PostDraft>({ title: '', body: '' })
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({})
@@ -106,7 +106,7 @@ function App() {
       setPosts((currentPosts) => [newPost, ...currentPosts])
       setDraft({ title: '', body: '' })
       setQuery('')
-      setSortOption('id-desc')
+      setSortOption('source-reverse')
       setCurrentPage(1)
       setSubmitSuccess(
         'Post aggiunto alla sessione. JSONPlaceholder non lo conserverà dopo un ricaricamento.',
@@ -253,8 +253,8 @@ function App() {
                   value={sortOption}
                   onChange={(event) => handleSortChange(event.target.value)}
                 >
-                  <option value="id-desc">ID · più recenti</option>
-                  <option value="id-asc">ID · meno recenti</option>
+                  <option value="source-reverse">Sequenza inversa</option>
+                  <option value="source-original">Sequenza originale</option>
                   <option value="title-asc">Titolo · A–Z</option>
                   <option value="title-desc">Titolo · Z–A</option>
                 </select>
@@ -307,10 +307,11 @@ function App() {
               <div className="post-grid" aria-live="polite">
                 {page.items.map((post) => (
                   <article className="post-card" key={post.key}>
-                    <div className="post-card-meta">
-                      <span className="post-number">POST / {post.id}</span>
-                      {post.origin === 'session' && <span className="session-tag">SESSIONE</span>}
-                    </div>
+                    {post.origin === 'session' && (
+                      <div className="post-card-meta">
+                        <span className="session-tag">SESSIONE</span>
+                      </div>
+                    )}
                     <h3>{post.title}</h3>
                     <p>{post.body}</p>
                   </article>

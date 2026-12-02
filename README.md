@@ -9,9 +9,8 @@ tramite JSONPlaceholder.
 - Lista dei post da `https://jsonplaceholder.typicode.com/posts`.
 - Form con titolo e corpo obbligatori; la creazione invia una POST dimostrativa
   (`userId: 1`) e aggiorna solo lo stato della sessione.
-- Ricerca su titolo e testo; ordinamento per ID crescente/decrescente o titolo
-  A–Z/Z–A e paginazione di 10 post per pagina. Ordinamento iniziale: ID
-  decrescente.
+- Ricerca su titolo e testo; ordinamento per sequenza originale/inversa o
+  titolo A–Z/Z–A e paginazione di 10 post per pagina. Default: sequenza inversa.
 - Interfaccia pulita, chiara e responsive.
 - Nessun backend o dato persistente. Se la POST fallisce, mantenere il form,
   mostrare l'errore e consentire un nuovo tentativo.
@@ -20,6 +19,9 @@ tramite JSONPlaceholder.
 
 - La risposta API viene validata e mappata al modello frontend prima del
   rendering; una risposta malformata mostra un errore, non una lista vuota.
+- Gli ID ricevuti dall'API sono usati internamente per mappatura e ordinamento,
+  ma non vengono mostrati nell'interfaccia. Essendo una chiamata diretta dal
+  browser, restano ispezionabili nella risposta di rete.
 - JSONPlaceholder simula la POST ma non conserva il nuovo dato. Lo stato in
   memoria permette di provare il flusso senza backend, al costo di perdere il
   post al ricaricamento.

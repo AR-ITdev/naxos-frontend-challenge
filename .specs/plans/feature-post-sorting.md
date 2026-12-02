@@ -4,7 +4,8 @@ Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge
 
 ## Obiettivo
 
-Permettere di ordinare i post per ID o titolo senza modificare i dati originali.
+Permettere di ordinare secondo la sequenza dell'API o il titolo senza mostrare
+gli ID e senza modificare i dati originali.
 
 ## Dipendenze
 
@@ -17,11 +18,12 @@ React, TypeScript e Vite, secondo ADR-001.
 
 ## Output atteso
 
-- Ordinamento per ID crescente/decrescente.
+- Sequenza originale/inversa dell'API, determinata internamente dagli ID.
 - Ordinamento alfabetico del titolo A-Z/Z-A.
-- Ordinamento iniziale per ID decrescente.
+- Ordinamento iniziale per sequenza inversa.
 - Compatibilità con ricerca e paginazione.
 - Quando cambia l'ordinamento, tornare alla prima pagina.
+- Nessun identificativo numerico o riferimento all'ID mostrato nell'interfaccia.
 
 ## Verifiche
 
@@ -29,6 +31,7 @@ React, TypeScript e Vite, secondo ADR-001.
 - Nessuna modifica alla collezione sorgente.
 - Cambio ordinamento insieme a ricerca e paginazione.
 - Reset alla prima pagina quando cambia l'ordinamento.
+- Nessun ID visibile nelle card o nelle opzioni di ordinamento.
 
 ## Stato
 

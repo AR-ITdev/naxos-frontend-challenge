@@ -3,8 +3,8 @@ import type { Post } from '../types/post'
 export const POSTS_PER_PAGE = 10
 
 export const POST_SORT_OPTIONS = [
-  'id-desc',
-  'id-asc',
+  'source-reverse',
+  'source-original',
   'title-asc',
   'title-desc',
 ] as const
@@ -16,8 +16,8 @@ export function isPostSortOption(value: string): value is PostSortOption {
 }
 
 function comparePosts(a: Post, b: Post, sort: PostSortOption): number {
-  if (sort === 'id-asc') return a.id - b.id || a.key.localeCompare(b.key)
-  if (sort === 'id-desc') return b.id - a.id || a.key.localeCompare(b.key)
+  if (sort === 'source-original') return a.id - b.id || a.key.localeCompare(b.key)
+  if (sort === 'source-reverse') return b.id - a.id || a.key.localeCompare(b.key)
 
   const titleOrder = a.title.localeCompare(b.title, 'it', { sensitivity: 'base' })
   const orderedTitle = sort === 'title-asc' ? titleOrder : -titleOrder

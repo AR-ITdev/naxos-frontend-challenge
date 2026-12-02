@@ -13,11 +13,11 @@ test('search matches title and body without case sensitivity and leaves source i
   const originalOrder = posts.map((post) => post.key)
 
   assert.deepEqual(
-    getVisiblePosts(posts, 'SAMPLE', 'id-asc').map((post) => post.id),
+    getVisiblePosts(posts, 'SAMPLE', 'source-original').map((post) => post.id),
     [1],
   )
   assert.deepEqual(
-    getVisiblePosts(posts, 'zEb', 'id-asc').map((post) => post.id),
+    getVisiblePosts(posts, 'zEb', 'source-original').map((post) => post.id),
     [2],
   )
   assert.deepEqual(posts.map((post) => post.key), originalOrder)

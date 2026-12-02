@@ -22,7 +22,7 @@ React, TypeScript e Vite, secondo ADR-001.
   pagina corrente.
 - Tornare alla prima pagina quando cambia la ricerca o l'ordinamento e dopo
   una creazione riuscita. Dopo la creazione, azzerare la ricerca e ripristinare
-  l'ordinamento ID decrescente.
+  la sequenza inversa.
 - Stato coerente se il risultato filtrato non contiene elementi o riduce il
   numero di pagine disponibili.
 

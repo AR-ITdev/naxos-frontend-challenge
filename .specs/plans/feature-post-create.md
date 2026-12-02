@@ -23,7 +23,7 @@ React, TypeScript e Vite, secondo ADR-001.
 - Validazione dei campi vuoti e feedback comprensibile.
 - Inserimento locale in memoria dopo un invio valido.
 - Dopo la creazione riuscita, mostrare il nuovo post tornando alla prima
-  pagina, azzerando la ricerca e ripristinando l'ordinamento ID decrescente.
+  pagina, azzerando la ricerca e ripristinando la sequenza inversa.
 - Indicazione esplicita che la creazione non è persistita dal server.
 - Form presentato in una card sopra l'elenco dei post.
 

@@ -100,6 +100,8 @@ Prima di dichiarare concluso un intervento autorizzato:
 - Il comportamento della creazione simulata è trasparente per l'utente.
 - Ricerca, ordinamento e paginazione funzionano insieme senza modificare la
   collezione sorgente.
+- Gli ID dei post non sono mostrati nell'interfaccia; restano dati interni per
+  mappatura e ordinamento.
 - Dopo una creazione riuscita, ricerca e ordinamento si azzerano e il nuovo
   post viene mostrato in cima alla prima pagina.
 - Il progetto può essere avviato seguendo le istruzioni aggiornate nel README.
