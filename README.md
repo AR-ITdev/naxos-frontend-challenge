@@ -11,7 +11,8 @@ tramite JSONPlaceholder.
   (`userId: 1`) e aggiorna solo lo stato della sessione.
 - Ricerca su titolo e testo; ordinamento crescente/decrescente o titolo A–Z/Z–A
   e paginazione di 10 post per pagina. Default: decrescente.
-- Interfaccia pulita, chiara e responsive.
+- Interfaccia pulita, chiara e responsive, ispirata alla palette Naxos:
+  viola `#a855f7`, blu ardesia `#1e293b` e superfici chiare.
 - Nessun backend o dato persistente. Se la POST fallisce, mantenere il form,
   mostrare l'errore e consentire un nuovo tentativo.
 

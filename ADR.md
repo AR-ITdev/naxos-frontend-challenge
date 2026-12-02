@@ -36,8 +36,10 @@ questo ADR.
 5. **Stack:** React, TypeScript e Vite, scelti dall'utente il 2026-12-02.
 6. **Persistenza e modello dati:** non introdurre backend, database o storage
    browser per il MVP. Di conseguenza non è previsto un diagramma ER.
-7. **Direzione visiva:** interfaccia pulita, chiara e responsive, con il form
-   in una card sopra l'elenco. Scelta dall'utente il 2026-12-02.
+7. **Direzione visiva:** interfaccia pulita, chiara e responsive, ispirata
+   allo stile Naxos (viola `#a855f7`, blu ardesia `#1e293b`, superfici chiare,
+   header scuro e card arrotondate), con il form in una card sopra l'elenco.
+   Scelta dall'utente il 2026-12-02.
 
 ## Alternative considerate
 

@@ -134,18 +134,21 @@ function App() {
   }
 
   return (
-    <div className="app-shell">
+    <>
       <header className="site-header">
-        <a className="brand" href="#" aria-label="Naxos Posts, pagina iniziale">
-          <span className="brand-mark" aria-hidden="true">N</span>
-          <span>Naxos <span className="brand-light">Posts</span></span>
-        </a>
-        <span className="api-indicator">
-          <span className="api-indicator-dot" aria-hidden="true" />
-          JSONPlaceholder · demo
-        </span>
+        <div className="site-header-inner">
+          <a className="brand" href="#" aria-label="Naxos Posts, pagina iniziale">
+            <span className="brand-mark" aria-hidden="true">N</span>
+            <span>Naxos <span className="brand-light">Posts</span></span>
+          </a>
+          <span className="api-indicator">
+            <span className="api-indicator-dot" aria-hidden="true" />
+            JSONPlaceholder · demo
+          </span>
+        </div>
       </header>
 
+      <div className="app-shell">
       <main>
         <section className="hero" aria-labelledby="page-title">
           <div className="hero-copy">
@@ -358,7 +361,8 @@ function App() {
         <span>Naxos Posts</span>
         <span>I post creati non persistono dopo il ricaricamento.</span>
       </footer>
-    </div>
+      </div>
+    </>
   )
 }
 
