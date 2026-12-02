@@ -1,0 +1,89 @@
+# Brief — Frontend Challenge
+
+## Obiettivo
+
+Realizzare una piccola interfaccia frontend per consultare i post di
+JSONPlaceholder e aggiungerne uno tramite form. La challenge valuta il modo in
+cui il problema viene compreso, le priorità e le scelte UX, oltre al risultato
+tecnico.
+
+## Requisiti espliciti
+
+- Recuperare i post da `https://jsonplaceholder.typicode.com/posts`.
+- Presentare i post in una struttura leggibile.
+- Gestire caricamento ed errori del recupero dati.
+- Consentire l'aggiunta di un post tramite form; la richiesta può essere
+  simulata o gestita localmente.
+- Rifiutare input vuoti e fornire feedback chiaro.
+- Sono state selezionate tutte le funzionalità extra: ricerca, ordinamento e
+  paginazione per gestire l'elenco.
+- Rendere semplice l'avvio del progetto con istruzioni nel README.
+
+## Perimetro approvato
+
+1. Mostrare titolo e corpo dei post in una lista o in card semplici.
+2. Esporre uno stato di caricamento e un messaggio di errore utile, con
+   possibilità di riprovare.
+3. Aggiungere un form con titolo e testo obbligatori, validazione e conferma
+   dell'esito.
+4. Inviare una POST simulata a JSONPlaceholder e inserire il risultato
+   nell'elenco solo nello stato della sessione.
+5. Aggiungere ricerca, ordinamento e paginazione.
+
+Stack approvato: React, TypeScript e Vite. Scelte approvate: 10 post per
+pagina, ordinamento iniziale per ID decrescente e opzioni ID crescente/
+decrescente e titolo A-Z/Z-A. La POST usa `userId: 1` come dato demo; se fallisce,
+si conserva il form e si offre un retry senza fallback locale silenzioso.
+
+## Assunzioni e ambiguità
+
+- JSONPlaceholder fornisce i dati iniziali; le sue risposte di scrittura sono
+  simulate e non persistono come in un backend reale.
+- Titolo e corpo sono i campi minimi proposti per un nuovo post, coerenti con
+  la forma dei dati mostrati dall'API.
+- La persistenza tra ricaricamenti non è richiesta: il nuovo post vive nello
+  stato locale della pagina.
+- Il POST invia `userId: 1` come valore dimostrativo; non rappresenta
+  l'identità di un utente reale.
+- Stack scelto dall'utente: React, TypeScript e Vite.
+- Direzione visiva scelta dall'utente: pulita, chiara e responsive.
+- POST, ricerca, ordinamento e paginazione devono funzionare insieme.
+- La risposta API va validata e mappata a un modello frontend tipizzato prima
+  del rendering; i campi non usati nell'interfaccia non vanno esposti.
+
+## Fuori dal perimetro iniziale
+
+- Backend o database persistente.
+- Autenticazione, modifica/eliminazione dei post e sincronizzazione tra utenti.
+- Persistenza in backend, database o storage browser.
+
+## Prima di iniziare — ragionamento iniziale
+
+Userei React, TypeScript e Vite per mostrare i post e gestire stati chiari di
+caricamento ed errore. Il form validerebbe titolo e corpo, invierebbe una POST
+simulata e mostrerebbe il nuovo elemento solo nella sessione. Includerei ricerca, ordinamento e paginazione in un'interfaccia pulita, chiara
+e responsive; non introdurrei persistenza o backend. Restano da definire i
+dettagli dei controlli di ordinamento e paginazione.
+
+## Criteri di accettazione
+
+- La lista viene popolata dai dati dell'endpoint e resta comprensibile.
+- Caricamento, errore e ripetizione del caricamento sono gestiti.
+- Il form richiede titolo e corpo e segnala gli errori vicino all'interazione.
+- Un invio valido mostra il post nell'interfaccia e comunica chiaramente
+  l'esito simulato.
+- Risposte API malformate producono un errore esplicito e non vengono mostrate
+  come dati validi.
+- Ricerca, ordinamento e paginazione funzionano insieme senza alterare la
+  collezione sorgente.
+- Il progetto si avvia con le istruzioni aggiornate nel README.
+- La consegna spiega scelte, esclusioni, compromessi, miglioramenti futuri e
+  strumenti AI eventualmente utilizzati.
+
+## Stato
+
+Brief ricavato dalla challenge di origine, il cui testo integrale resta locale
+e non è incluso nel repository pubblico. Perimetro, stack ed estetica sono
+stati scelti dall'utente il 2026-12-02. Nessuna implementazione è inclusa.
+Dimensione e opzioni dei controlli restano dettagli da confermare in
+progettazione.

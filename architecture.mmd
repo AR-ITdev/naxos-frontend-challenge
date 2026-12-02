@@ -1,0 +1,29 @@
+flowchart LR
+    User[Utente]
+    UI[Interfaccia frontend]
+    PostList[Lista dei post]
+    PostForm[Form di creazione]
+    Validation[Validazione client]
+    SessionState[Stato temporaneo della pagina]
+    DataMapping[Validazione e mapping API]
+    Search[Ricerca titolo/corpo]
+    Sort[Ordinamento]
+    Pagination[Paginazione]
+    API[JSONPlaceholder API]
+
+    User --> UI
+    UI --> PostList
+    PostList -->|GET /posts| API
+    API -->|corpo risposta GET/POST| DataMapping
+    API -->|errore di rete o HTTP| UI
+    DataMapping -->|modello frontend tipizzato| PostList
+    DataMapping -->|risposta non valida| UI
+    User --> PostForm
+    PostForm --> Validation
+    Validation -->|POST simulata| API
+    DataMapping -->|esito valido| SessionState
+    SessionState --> PostList
+    PostList --> Search
+    Search --> Sort
+    Sort --> Pagination
+    Pagination --> UI

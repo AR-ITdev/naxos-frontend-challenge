@@ -1,0 +1,58 @@
+# ADR-001 — Perimetro e architettura della Frontend Challenge
+
+- **Stato:** approvata dall'utente il 2026-12-02.
+- **Data:** 2026-12-02.
+
+## Contesto
+
+La challenge richiede la visualizzazione di post da JSONPlaceholder, creazione
+tramite form, stati di loading/errore e validazione. L'utente ha scelto tutti
+gli extra (ricerca, ordinamento e paginazione) e React + TypeScript + Vite.
+Al momento `frontend/` contiene documentazione, ma non un'applicazione.
+
+## Decisioni approvate
+
+1. **Perimetro MVP:** client frontend per lettura e creazione simulata dei
+   post; niente backend, autenticazione, modifica/eliminazione o sincronizzazione.
+2. **Lettura dati:** recuperare la lista da
+   `https://jsonplaceholder.typicode.com/posts` e mostrare loading, errore,
+   retry e contenuto.
+3. **Creazione:** richiedere titolo e corpo non vuoti e inviare una POST
+   simulata a JSONPlaceholder. La UI deve chiarire che il dato non è persistito
+   dal servizio; aggiungerlo alla lista solo nello stato della sessione.
+   Inviare `userId: 1` come valore demo, non come identità dell'utente.
+   Se la POST fallisce, conservare i campi, mostrare l'errore e permettere un
+   retry; non aggiungere in silenzio il post solo localmente.
+4. **Extra:** includere ricerca su titolo/corpo, ordinamento e paginazione.
+   Usare 10 elementi per pagina. Ordinare per ID crescente/decrescente o titolo
+   A-Z/Z-A; default ID decrescente. L'utente ha confermato queste scelte il
+   2026-12-02.
+5. **Stack:** React, TypeScript e Vite, scelti dall'utente il 2026-12-02.
+6. **Persistenza e modello dati:** non introdurre backend, database o storage
+   browser per il MVP. Di conseguenza non è previsto un diagramma ER.
+7. **Direzione visiva:** interfaccia pulita, chiara e responsive, scelta
+   dall'utente il 2026-12-02.
+
+## Alternative considerate
+
+| Opzione | Vantaggi | Svantaggi |
+| --- | --- | --- |
+| POST simulata e stato in memoria — scelta approvata | Verifica l'invio e mantiene la demo semplice | JSONPlaceholder non persiste il post, che scompare al ricaricamento |
+| Persistenza locale (es. storage browser) | Conserva il post tra ricaricamenti | Non richiesta dal brief e può confondere la simulazione dell'API |
+| Backend/database | Persistenza reale e possibilità di estensione | Fuori dal perimetro e aumenta sensibilmente complessità |
+
+## Conseguenze
+
+- La creazione invia una POST dimostrativa e aggiorna lo stato locale; non è
+  persistenza server-side.
+- Gestione errori e stati vuoti sono parte dell'esperienza, non fallback
+  silenziosi.
+- L'implementazione deve rispettare React, TypeScript e Vite; nuove dipendenze
+  richiedono motivazione e approvazione.
+- Ricerca, ordinamento e paginazione fanno parte del perimetro approvato.
+
+## Decisioni aperte
+
+- Eventuali requisiti di accessibilità ulteriori rispetto al supporto base.
+- Eventuali modifiche alla dimensione pagina o alle opzioni di ordinamento
+  proposte durante la progettazione UI.
