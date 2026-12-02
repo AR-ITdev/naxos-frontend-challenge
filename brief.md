@@ -25,15 +25,17 @@ tecnico.
 2. Esporre uno stato di caricamento e un messaggio di errore utile, con
    possibilità di riprovare.
 3. Aggiungere un form con titolo e testo obbligatori, validazione e conferma
-   dell'esito.
+   dell'esito, in una card sopra l'elenco dei post.
 4. Inviare una POST simulata a JSONPlaceholder e inserire il risultato
    nell'elenco solo nello stato della sessione.
 5. Aggiungere ricerca, ordinamento e paginazione.
 
 Stack approvato: React, TypeScript e Vite. Scelte approvate: 10 post per
 pagina, ordinamento iniziale per ID decrescente e opzioni ID crescente/
-decrescente e titolo A-Z/Z-A. La POST usa `userId: 1` come dato demo; se fallisce,
-si conserva il form e si offre un retry senza fallback locale silenzioso.
+decrescente e titolo A-Z/Z-A. Quando cambiano ricerca o ordinamento, e dopo
+una creazione riuscita, la paginazione torna alla prima pagina. La POST usa
+`userId: 1` come dato demo; se fallisce, si conserva il form e si offre un
+retry senza fallback locale silenzioso.
 
 ## Assunzioni e ambiguità
 
@@ -47,7 +49,10 @@ si conserva il form e si offre un retry senza fallback locale silenzioso.
   l'identità di un utente reale.
 - Stack scelto dall'utente: React, TypeScript e Vite.
 - Direzione visiva scelta dall'utente: pulita, chiara e responsive.
+- Posizione del form scelta: card sopra l'elenco dei post.
 - POST, ricerca, ordinamento e paginazione devono funzionare insieme.
+- Una modifica alla ricerca o all'ordinamento e una creazione riuscita
+  riportano alla prima pagina.
 - La risposta API va validata e mappata a un modello frontend tipizzato prima
   del rendering; i campi non usati nell'interfaccia non vanno esposti.
 
@@ -61,9 +66,11 @@ si conserva il form e si offre un retry senza fallback locale silenzioso.
 
 Userei React, TypeScript e Vite per mostrare i post e gestire stati chiari di
 caricamento ed errore. Il form validerebbe titolo e corpo, invierebbe una POST
-simulata e mostrerebbe il nuovo elemento solo nella sessione. Includerei ricerca, ordinamento e paginazione in un'interfaccia pulita, chiara
-e responsive; non introdurrei persistenza o backend. Restano da definire i
-dettagli dei controlli di ordinamento e paginazione.
+simulata e mostrerebbe il nuovo elemento solo nella sessione, con il form in
+una card sopra l'elenco. Includerei ricerca, ordinamento e paginazione in
+un'interfaccia pulita, chiara e responsive; ricerca e ordinamento, come una
+creazione riuscita, riportano alla prima pagina. Non introdurrei persistenza o
+backend.
 
 ## Criteri di accettazione
 
@@ -76,6 +83,8 @@ dettagli dei controlli di ordinamento e paginazione.
   come dati validi.
 - Ricerca, ordinamento e paginazione funzionano insieme senza alterare la
   collezione sorgente.
+- Cambiando ricerca o ordinamento, e dopo una creazione riuscita, si torna alla
+  prima pagina.
 - Il progetto si avvia con le istruzioni aggiornate nel README.
 - La consegna spiega scelte, esclusioni, compromessi, miglioramenti futuri e
   strumenti AI eventualmente utilizzati.
@@ -85,5 +94,3 @@ dettagli dei controlli di ordinamento e paginazione.
 Brief ricavato dalla challenge di origine, il cui testo integrale resta locale
 e non è incluso nel repository pubblico. Perimetro, stack ed estetica sono
 stati scelti dall'utente il 2026-12-02. Nessuna implementazione è inclusa.
-Dimensione e opzioni dei controlli restano dettagli da confermare in
-progettazione.

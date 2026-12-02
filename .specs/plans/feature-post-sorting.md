@@ -21,12 +21,14 @@ React, TypeScript e Vite, secondo ADR-001.
 - Ordinamento alfabetico del titolo A-Z/Z-A.
 - Ordinamento iniziale per ID decrescente.
 - Compatibilità con ricerca e paginazione.
+- Quando cambia l'ordinamento, tornare alla prima pagina.
 
 ## Verifiche
 
 - Ogni criterio e direzione d'ordinamento.
 - Nessuna modifica alla collezione sorgente.
 - Cambio ordinamento insieme a ricerca e paginazione.
+- Reset alla prima pagina quando cambia l'ordinamento.
 
 ## Stato
 

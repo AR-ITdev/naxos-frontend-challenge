@@ -20,13 +20,18 @@ React, TypeScript e Vite, secondo ADR-001.
 - 10 post per pagina.
 - Controlli accessibili per pagina precedente/successiva e indicatore della
   pagina corrente.
-- Aggiornamento coerente quando cambiano ricerca o ordinamento.
-- Stato coerente se un filtro riduce il numero di pagine disponibili.
+- Tornare alla prima pagina quando cambia la ricerca o l'ordinamento e dopo
+  una creazione riuscita.
+- Stato coerente se il risultato filtrato non contiene elementi o riduce il
+  numero di pagine disponibili.
 
 ## Verifiche
 
 - Prima e ultima pagina, lista vuota e ultima pagina parziale.
-- Ricerca o ordinamento che riducono le pagine disponibili.
+- Ricerca o ordinamento modificati mentre si è su una pagina successiva:
+  tornare alla prima pagina e gestire risultati vuoti.
+- Creazione riuscita mentre si è su una pagina successiva: mostrare il nuovo
+  post dalla prima pagina.
 - Controlli disabilitati ai limiti e accessibili da tastiera.
 
 ## Stato

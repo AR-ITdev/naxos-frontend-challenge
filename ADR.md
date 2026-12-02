@@ -25,13 +25,14 @@ Al momento `frontend/` contiene documentazione, ma non un'applicazione.
    retry; non aggiungere in silenzio il post solo localmente.
 4. **Extra:** includere ricerca su titolo/corpo, ordinamento e paginazione.
    Usare 10 elementi per pagina. Ordinare per ID crescente/decrescente o titolo
-   A-Z/Z-A; default ID decrescente. L'utente ha confermato queste scelte il
-   2026-12-02.
+   A-Z/Z-A; default ID decrescente. Quando cambia la ricerca o l'ordinamento,
+   e dopo una creazione riuscita, tornare alla prima pagina. L'utente ha
+   confermato queste scelte il 2026-12-02.
 5. **Stack:** React, TypeScript e Vite, scelti dall'utente il 2026-12-02.
 6. **Persistenza e modello dati:** non introdurre backend, database o storage
    browser per il MVP. Di conseguenza non è previsto un diagramma ER.
-7. **Direzione visiva:** interfaccia pulita, chiara e responsive, scelta
-   dall'utente il 2026-12-02.
+7. **Direzione visiva:** interfaccia pulita, chiara e responsive, con il form
+   in una card sopra l'elenco. Scelta dall'utente il 2026-12-02.
 
 ## Alternative considerate
 
@@ -54,5 +55,3 @@ Al momento `frontend/` contiene documentazione, ma non un'applicazione.
 ## Decisioni aperte
 
 - Eventuali requisiti di accessibilità ulteriori rispetto al supporto base.
-- Eventuali modifiche alla dimensione pagina o alle opzioni di ordinamento
-  proposte durante la progettazione UI.
