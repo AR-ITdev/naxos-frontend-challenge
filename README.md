@@ -9,10 +9,38 @@ tramite JSONPlaceholder.
 - Lista dei post da `https://jsonplaceholder.typicode.com/posts`.
 - Form con titolo e corpo obbligatori; la creazione invia una POST dimostrativa
   (`userId: 1`) e aggiorna solo lo stato della sessione.
-- Ricerca, ordinamento per ID/titolo e paginazione di 10 post per pagina.
+- Ricerca su titolo e testo; ordinamento per ID crescente/decrescente o titolo
+  A–Z/Z–A e paginazione di 10 post per pagina. Ordinamento iniziale: ID
+  decrescente.
 - Interfaccia pulita, chiara e responsive.
 - Nessun backend o dato persistente. Se la POST fallisce, mantenere il form,
   mostrare l'errore e consentire un nuovo tentativo.
+
+## Scelte e compromessi
+
+- La risposta API viene validata e mappata al modello frontend prima del
+  rendering; una risposta malformata mostra un errore, non una lista vuota.
+- JSONPlaceholder simula la POST ma non conserva il nuovo dato. Lo stato in
+  memoria permette di provare il flusso senza backend, al costo di perdere il
+  post al ricaricamento.
+- Dopo una creazione riuscita, ricerca e ordinamento tornano ai valori iniziali
+  e il nuovo post appare in cima alla prima pagina.
+
+## Fuori dal perimetro MVP
+
+Persistenza reale, backend, autenticazione, modifica o eliminazione dei post e
+sincronizzazione tra utenti non fanno parte di questa versione.
+
+## Possibili sviluppi futuri
+
+Non è stata selezionata una roadmap per questa consegna. Le funzionalità fuori
+dal perimetro MVP non sono impegni già pianificati.
+
+## Strumenti AI
+
+È stato utilizzato un assistente AI in VS Code per supportare analisi,
+documentazione, implementazione e verifiche. Perimetro, scelte UX e decisioni
+architetturali sono stati definiti o confermati dall'utente.
 
 ## Documenti di progetto
 
@@ -43,8 +71,7 @@ npm run build
 
 La lista iniziale arriva da JSONPlaceholder. I post creati vengono inviati
 all'API dimostrativa e aggiunti solo allo stato della sessione: non persistono
-dopo un ricaricamento. Una creazione riuscita azzera ricerca e ordinamento,
-torna alla prima pagina e mostra il nuovo post in cima.
+dopo un ricaricamento.
 
 Il lavoro è tracciato nell'[issue #1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
 e nei piani `.specs/plans/`.

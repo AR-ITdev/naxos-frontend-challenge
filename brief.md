@@ -66,16 +66,14 @@ decrescente per mostrare il nuovo post in cima.
 - Autenticazione, modifica/eliminazione dei post e sincronizzazione tra utenti.
 - Persistenza in backend, database o storage browser.
 
-## Prima di iniziare — ragionamento iniziale
+## Scelte implementate
 
-Userei React, TypeScript e Vite per mostrare i post e gestire stati chiari di
-caricamento ed errore. Il form validerebbe titolo e corpo, invierebbe una POST
-simulata e mostrerebbe il nuovo elemento solo nella sessione, con il form in
-una card sopra l'elenco. Includerei ricerca, ordinamento e paginazione in
-un'interfaccia pulita, chiara e responsive; ricerca e ordinamento, come una
-creazione riuscita, riportano alla prima pagina. Dopo la creazione, azzererei
-ricerca e ordinamento per mostrare il nuovo post. Non introdurrei persistenza o
-backend.
+React, TypeScript e Vite alimentano una UI pulita e responsive. La lista
+valida e mappa la risposta API; il form in una card sopra l'elenco invia una
+POST dimostrativa, mantenendo i nuovi post solo nella sessione. Ricerca e
+ordinamento riportano alla prima pagina; dopo la creazione riuscita si
+azzerano ricerca e ordinamento per mostrare il nuovo post in cima. Non sono
+stati aggiunti backend o persistenza.
 
 ## Criteri di accettazione
 

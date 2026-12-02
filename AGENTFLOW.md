@@ -28,8 +28,9 @@
    criteri e rivedere il diff interessato. Distinguere verifiche eseguite e
    limiti non coperti.
 8. **Chiusura e versionamento:** aggiornare piano, ADR e architettura se
-   pertinente; riferire verifiche e deviazioni. Branch/commit/PR/push/deploy
-   seguono le regole sotto e richiedono le autorizzazioni specificate.
+   pertinente; riferire verifiche, deviazioni e strumenti AI eventualmente
+   utilizzati. Branch/commit/PR/push/deploy seguono le regole sotto e
+   richiedono le autorizzazioni specificate.
 
 ## Issue, branch e commit
 

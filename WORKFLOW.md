@@ -104,7 +104,7 @@ Prima di dichiarare concluso un intervento autorizzato:
   post viene mostrato in cima alla prima pagina.
 - Il progetto può essere avviato seguendo le istruzioni aggiornate nel README.
 - La consegna spiega sinteticamente decisioni, esclusioni, compromessi e
-  possibili miglioramenti.
+  possibili miglioramenti, oltre agli strumenti AI eventualmente utilizzati.
 
 ## Ciclo documentale e Git
 
