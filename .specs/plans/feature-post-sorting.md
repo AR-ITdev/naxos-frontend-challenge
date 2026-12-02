@@ -1,5 +1,7 @@
 # Feature: Ordinamento dei post
 
+Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+
 ## Obiettivo
 
 Permettere di ordinare i post per ID o titolo senza modificare i dati originali.

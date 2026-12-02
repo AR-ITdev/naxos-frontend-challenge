@@ -29,5 +29,8 @@ Al momento il repository contiene solo documentazione e diagrammi: non ci sono
 dipendenze o comandi di avvio da eseguire. Le istruzioni per installazione e
 avvio andranno aggiunte quando l'applicazione sarà implementata.
 
+Il lavoro è tracciato nell'[issue #1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+e nei piani `.specs/plans/`.
+
 Il testo integrale della challenge di origine e il profilo agente
 personalizzato restano locali e non fanno parte del contenuto pubblico.

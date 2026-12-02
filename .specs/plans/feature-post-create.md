@@ -1,5 +1,7 @@
 # Feature: Creazione simulata di un post
 
+Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+
 ## Obiettivo
 
 Permettere la composizione di un post con titolo e corpo e visualizzarlo

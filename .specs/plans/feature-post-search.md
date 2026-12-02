@@ -1,5 +1,7 @@
 # Feature: Ricerca dei post
 
+Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+
 ## Obiettivo
 
 Consentire di trovare rapidamente i post filtrando per titolo e corpo.

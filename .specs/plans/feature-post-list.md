@@ -1,5 +1,7 @@
 # Feature: Consultazione dei post
 
+Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+
 ## Obiettivo
 
 Caricare e presentare i post remoti con stati espliciti di caricamento, errore,

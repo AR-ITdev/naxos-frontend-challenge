@@ -1,5 +1,7 @@
 # Feature: Paginazione dei post
 
+Issue di tracciamento: [#1](https://github.com/AR-ITdev/naxos-frontend-challenge/issues/1)
+
 ## Obiettivo
 
 Rendere gestibile la lista mostrando un numero limitato di elementi per pagina.
